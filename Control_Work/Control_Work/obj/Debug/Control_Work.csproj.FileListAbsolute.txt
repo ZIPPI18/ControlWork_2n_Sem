@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\Control_Work\Control_Work\obj\Debug\Control_Work.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Control_Work\Control_Work\obj\Debug\Control_Work.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Control_Work\Control_Work\bin\Debug\Control_Work.exe.config
+C:\Users\User\source\repos\Control_Work\Control_Work\bin\Debug\Control_Work.exe
+C:\Users\User\source\repos\Control_Work\Control_Work\bin\Debug\Control_Work.pdb
+C:\Users\User\source\repos\Control_Work\Control_Work\obj\Debug\Control_Work.exe
+C:\Users\User\source\repos\Control_Work\Control_Work\obj\Debug\Control_Work.pdb
